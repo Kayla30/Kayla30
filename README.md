@@ -42,6 +42,6 @@ Building responsive gameplay systems, custom engine architectures, and performan
 
 ### 📫 Connect With Me
 
-- **Portfolio:** ([https://yourportfolio.com](https://0137771.wixsite.com/qistinagametech))
-- **LinkedIn:** [linkedin.com/in/yourprofile](https://www.linkedin.com/in/nur-qistina-amrizal/)
+- **Portfolio:** Check out [My Visual Portfolio](https://0137771.wixsite.com/qistinagametech)
+- **LinkedIn:** Connect me on [LinkedIn](https://www.linkedin.com/in/nur-qistina-amrizal/)
 - **Email:** qistina.work832@gmail.com
